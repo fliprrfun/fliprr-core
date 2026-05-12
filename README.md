@@ -39,7 +39,7 @@ Solana produces over 30,000 new tokens daily. Existing terminals provide the sam
 
 ## Tier System
 
-Hold $FLIPR to unlock protocol advantages.
+Hold $FLIPRR to unlock protocol advantages.
 
 | Tier | Requirement | Perks |
 |------|-------------|-------|
